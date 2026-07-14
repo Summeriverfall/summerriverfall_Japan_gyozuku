@@ -218,3 +218,27 @@
     });
   });
 })();
+
+/* ---- Collapsible service groups (fold same-item durations; tap head to show all) ---- */
+(function () {
+  document.querySelectorAll(".opt-group-head").forEach(function (head) {
+    head.addEventListener("click", function () {
+      var g = head.closest(".opt-group");
+      if (!g) return;
+      var open = g.getAttribute("data-open") === "true";
+      g.setAttribute("data-open", open ? "false" : "true");
+      head.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+  });
+  /* keep a group open when a radio inside it becomes selected */
+  document.querySelectorAll('.opt-group input[type="radio"]').forEach(function (r) {
+    r.addEventListener("change", function () {
+      var g = r.closest(".opt-group");
+      if (g) {
+        g.setAttribute("data-open", "true");
+        var h = g.querySelector(".opt-group-head");
+        if (h) h.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+})();
