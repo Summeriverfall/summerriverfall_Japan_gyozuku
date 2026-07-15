@@ -1993,3 +1993,19 @@ html[lang="zh-CN"] .hero-nav-pill {
 .opt-group-body{display:none;flex-direction:column;gap:.5rem;padding:0 .7rem .7rem;}
 .opt-group[data-open="true"] .opt-group-body{display:flex;}
 @media(max-width:600px){.opt-group-head{padding:.85rem .9rem;}.ogh-name{font-size:.98rem;}.ogh-hint{display:none;}}
+
+/* ===== 御足苑 hero → solid warm-cream + jade glow (no photo) ===== */
+.hero{
+  background:
+    radial-gradient(ellipse at 68% 16%, rgba(47,128,103,0.13) 0%, transparent 56%),
+    radial-gradient(ellipse at 12% 86%, rgba(116,183,160,0.10) 0%, transparent 55%),
+    linear-gradient(180deg, #f8f4ec 0%, #ece4d6 100%);
+}
+.hero-carousel, .hero-grid-overlay{ display:none; }
+.hero-content h1{ color: var(--charcoal); }
+.hero-tag{ color: var(--gold); }
+.hero-sub{ color: var(--charcoal-light); }
+.hero-nav-pill{ color: var(--charcoal); border-color: rgba(36,28,22,0.22); }
+.hero-nav-pill:hover{ background: rgba(47,128,103,0.12); border-color: var(--gold); color: var(--gold); }
+.hero-scroll span{ color: var(--charcoal-light); }
+.scroll-line{ background: linear-gradient(to bottom, rgba(47,128,103,0.7), transparent); }
